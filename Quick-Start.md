@@ -93,7 +93,7 @@ plugins:
   - local: protoc-gen-go
     out: gen
     opt:
-      - module=example.com/my-nats-service/gen
+      - paths=source_relative
   
   - local: protoc-gen-nats-micro
     out: gen
@@ -102,7 +102,7 @@ plugins:
       - language=go
 ```
 
-**Important**: The `module` parameter is required and must match your Go module path + `/gen`.
+**Important**: The `module` parameter is required for `protoc-gen-nats-micro` and must match your Go module path + `/gen`.
 
 ### 4. Get Dependencies
 
