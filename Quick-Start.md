@@ -87,16 +87,22 @@ Create `buf.gen.yaml`:
 
 ```yaml
 version: v2
+managed:
+  enabled: false
 plugins:
-  - remote: buf.build/protocolbuffers/go
+  - local: protoc-gen-go
     out: gen
     opt:
-      - paths=source_relative
+      - module=example.com/my-nats-service/gen
+  
   - local: protoc-gen-nats-micro
     out: gen
     opt:
-      - paths=source_relative
+      - module=example.com/my-nats-service/gen
+      - language=go
 ```
+
+**Important**: The `module` parameter is required and must match your Go module path + `/gen`.
 
 ### 4. Get Dependencies
 
