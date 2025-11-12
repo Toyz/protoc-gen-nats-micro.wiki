@@ -5,7 +5,9 @@ A Protocol Buffers compiler plugin that generates type-safe NATS microservice co
 ## Quick Links
 
 - **[API Reference](API-Reference)** - Complete proto extension options reference
+- **[Go Guide](Go-Guide)** - Go-specific implementation guide
 - **[TypeScript Guide](TypeScript-Guide)** - TypeScript-specific documentation
+- **[Python Guide](Python-Guide)** - Python async/await implementation guide
 - [GitHub Repository](https://github.com/Toyz/protoc-gen-nats-micro)
 
 ## Getting Started
@@ -100,7 +102,14 @@ fmt.Println(resp.Message) // "Hello, World!"
 - **[API Reference](API-Reference)** - All proto extension options
   - Service options (subject_prefix, name, version, timeout, metadata, skip, json)
   - Endpoint options (timeout, skip, metadata)
-  - Generated code reference (Go and TypeScript)
+  - Generated code reference (Go, TypeScript, Python)
+
+- **[Go Guide](Go-Guide)** - Go implementation guide
+  - Setup and code generation
+  - Client and server usage
+  - Interceptors and middleware
+  - Headers and metadata
+  - Error handling and timeouts
 
 - **[TypeScript Guide](TypeScript-Guide)** - TypeScript implementation
   - Setup and code generation
@@ -109,11 +118,11 @@ fmt.Println(resp.Message) // "Hello, World!"
   - Interceptors and headers
   - Error handling
 
-- **Python Guide** - Python async/await implementation
+- **[Python Guide](Python-Guide)** - Python async/await implementation
   - Async client and server
   - Type hints with dataclasses
   - Interceptors and headers
-  - Error handling
+  - Error handling and timeouts
 
 ### Advanced Topics
 
