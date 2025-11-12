@@ -89,7 +89,7 @@ fmt.Println(resp.Message) // "Hello, World!"
 - **Metadata** - Service and endpoint-level for discovery and operations
 - **Interceptors** - Middleware for logging, auth, tracing (client and server)
 - **Headers** - Bidirectional header propagation (request and response)
-- **Multi-language** - Go, TypeScript (Rust planned)
+- **Multi-language** - Go, TypeScript, Python (Rust planned)
 - **Automatic service discovery** - Via NATS, no external dependencies
 - **Built-in load balancing** - NATS queue groups
 
@@ -106,6 +106,12 @@ fmt.Println(resp.Message) // "Hello, World!"
   - Setup and code generation
   - Client usage
   - Server implementation
+  - Interceptors and headers
+  - Error handling
+
+- **Python Guide** - Python async/await implementation
+  - Async client and server
+  - Type hints with dataclasses
   - Interceptors and headers
   - Error handling
 
@@ -130,10 +136,9 @@ Existing NATS code generation tools like nRPC were abandoned and didn't integrat
 
 Check out the [examples directory](https://github.com/Toyz/protoc-gen-nats-micro/tree/main/examples) for complete working code:
 
-- `complex-server` - Multi-service setup
-- `complex-client` - Client with error handling
-- `simple-ts` - TypeScript client/server
-- `rest-gateway` - Optional HTTP/JSON gateway
+- `complex-go` - Multi-service Go server and client with interceptors
+- `simple-ts` - TypeScript async client and server
+- `simple-py` - Python async client and server
 
 ## Community
 
