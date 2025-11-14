@@ -25,10 +25,10 @@ go install github.com/toyz/protoc-gen-nats-micro/cmd/protoc-gen-nats-micro@lates
 ```protobuf
 syntax = "proto3";
 package hello.v1;
-import "nats/options.proto";
+import "natsmicro/options.proto";
 
 service GreeterService {
-  option (nats.micro.service) = {
+  option (natsmicro.service) = {
     subject_prefix: "hello.v1"
   };
   

@@ -33,12 +33,12 @@ syntax = "proto3";
 
 package greeter.v1;
 
-import "nats/options.proto";
+import "natsmicro/options.proto";
 
 option go_package = "example.com/my-nats-service/gen/greeter/v1";
 
 service GreeterService {
-  option (nats.micro.service) = {
+  option (natsmicro.service) = {
     subject_prefix: "greeter.v1"
     name: "greeter_service"
     version: "1.0.0"
@@ -106,7 +106,7 @@ plugins:
 
 ### 4. Get Dependencies
 
-Copy the `nats/options.proto` file from the protoc-gen-nats-micro repo into your `proto/nats/` directory, or add it to your buf dependencies.
+Copy the `natsmicro/options.proto` file from the protoc-gen-nats-micro repo into your `proto/nats/` directory, or add it to your buf dependencies.
 
 ### 5. Generate Code
 
@@ -269,9 +269,9 @@ Make sure `$GOPATH/bin` is in your PATH:
 export PATH=$PATH:$(go env GOPATH)/bin
 ```
 
-### "nats/options.proto: file not found"
+### "natsmicro/options.proto: file not found"
 
-Copy `proto/nats/options.proto` from the [protoc-gen-nats-micro repo](https://github.com/Toyz/protoc-gen-nats-micro/tree/main/proto/nats) to your `proto/nats/` directory.
+Copy `proto/natsmicro/options.proto` from the [protoc-gen-nats-micro repo](https://github.com/Toyz/protoc-gen-nats-micro/tree/main/proto/nats) to your `proto/nats/` directory.
 
 ### "nats.io/micro: no required module provides package"
 
